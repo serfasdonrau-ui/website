@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buku Kas Pengeluaran Keuangan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>Sistem Pencatatan Keuangan</h1>
+            <p>Buku Kas Pengeluaran Bulanan (BKU)</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html" class="active">Kas Bulan Ini (Oktober 2025)</a></li>
+            <li><a href="arsip.html">Arsip Bulanan</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="kas-container">
+            <h2>Laporan Pengeluaran - Oktober 2025</h2>
+            <div class="info-box">
+                <p>Total Saldo Awal: **Rp 15.000.000**</p>
+                <p>Total Pengeluaran Bulan Ini: <span class="pengeluaran-total">Rp 3.250.000</span></p>
+                <p>Sisa Saldo Akhir: **Rp 11.750.000**</p>
+            </div>
+
+            <table class="kas-table">
+                <thead>
+                    <tr>
+                        <th>No.</th>
+                        <th>Tanggal</th>
+                        <th>Nomor Bukti</th>
+                        <th>Uraian Pengeluaran</th>
+                        <th>Jumlah (Rp)</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-label="No.">1</td>
+                        <td data-label="Tanggal">03/10/2025</td>
+                        <td data-label="Nomor Bukti">BKP/10/001</td>
+                        <td data-label="Uraian">Pembayaran Tagihan Listrik & Air</td>
+                        <td data-label="Jumlah (Rp)">1.500.000</td>
+                        <td data-label="Aksi"><button class="btn-edit">Edit</button> <button class="btn-hapus">Hapus</button></td>
+                    </tr>
+                    <tr>
+                        <td data-label="No.">2</td>
+                        <td data-label="Tanggal">05/10/2025</td>
+                        <td data-label="Nomor Bukti">BKP/10/002</td>
+                        <td data-label="Uraian">Pembelian Bahan Baku/ATK</td>
+                        <td data-label="Jumlah (Rp)">750.000</td>
+                        <td data-label="Aksi"><button class="btn-edit">Edit</button> <button class="btn-hapus">Hapus</button></td>
+                    </tr>
+                    <tr>
+                        <td data-label="No.">3</td>
+                        <td data-label="Tanggal">12/10/2025</td>
+                        <td data-label="Nomor Bukti">BKP/10/003</td>
+                        <td data-label="Uraian">Biaya Transportasi Dinas</td>
+                        <td data-label="Jumlah (Rp)">1.000.000</td>
+                        <td data-label="Aksi"><button class="btn-edit">Edit</button> <button class="btn-hapus">Hapus</button></td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="4" class="total-label">TOTAL PENGELUARAN</td>
+                        <td class="total-amount">3.250.000</td>
+                        <td></td>
+                    </tr>
+                </tfoot>
+            </table>
+            
+            <button class="btn-cetak">Cetak Laporan</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Sistem Pengarsipan Keuangan. Hak Cipta Dilindungi.</p>
+        <p>Dibuat oleh: **[Servas Don Rau]**</p>
+    </footer>
+</body>
+</html>

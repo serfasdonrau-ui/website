@@ -1,0 +1,253 @@
+/* Palet Warna */
+:root {
+    --primary-color: #007bff; /* Biru terang */
+    --secondary-color: #6c757d; /* Abu-abu */
+    --success-color: #28a745; /* Hijau */
+    --danger-color: #dc3545; /* Merah */
+    --bg-light: #f8f9fa; /* Latar belakang terang */
+    --text-dark: #343a40; /* Teks gelap */
+}
+
+/* Global Styling */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+}
+
+header {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+header h1 {
+    /* Tambahkan di file style.css */
+
+footer p:last-child {
+    margin-top: 5px;
+    font-size: 0.8em;
+    opacity: 0.8;
+}
+    margin: 0 0 5px 0;
+    font-size: 2em;
+}
+
+nav {
+    background-color: #e9ecef;
+    padding: 10px 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--text-dark);
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+main {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 20px auto;
+    background-color: white;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    border-radius: 8px;
+}
+
+h2 {
+    color: var(--primary-color);
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+/* Info Box */
+.info-box {
+    background-color: #fff3cd; /* Kuning muda untuk informasi */
+    border-left: 5px solid #ffc107; /* Garis kuning */
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.pengeluaran-total {
+    color: var(--danger-color);
+    font-weight: bold;
+}
+
+/* Table Styling */
+.kas-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.kas-table thead th {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 12px;
+    border: 1px solid #0056b3;
+}
+
+.kas-table tbody td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.kas-table tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.kas-table td:nth-child(5) { /* Kolom Jumlah (Rp) */
+    text-align: right;
+    font-weight: bold;
+    color: var(--danger-color);
+}
+
+.kas-table tfoot td {
+    background-color: #343a40;
+    color: white;
+    font-weight: bold;
+    padding: 15px 10px;
+    font-size: 1.1em;
+}
+
+.total-label {
+    text-align: right !important;
+}
+
+/* Button Styling */
+button {
+    padding: 8px 12px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 0.9em;
+    margin: 2px;
+}
+
+.btn-edit {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.btn-hapus {
+    background-color: var(--danger-color);
+    color: white;
+}
+
+.btn-cetak {
+    background-color: var(--success-color);
+    color: white;
+    padding: 10px 20px;
+    display: block;
+    width: 100%;
+    margin-top: 20px;
+    font-size: 1.1em;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: var(--secondary-color);
+    color: white;
+    margin-top: 20px;
+}
+
+/* Arsip Page Specific */
+.arsip-list {
+    list-style: none;
+    padding: 0;
+}
+
+.arsip-list li {
+    background-color: #e9ecef;
+    margin-bottom: 10px;
+    padding: 15px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.arsip-list li a {
+    text-decoration: none;
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+.arsip-list li span {
+    color: var(--danger-color);
+    font-weight: bold;
+}
+
+/* Responsive Table (Ponsel) */
+@media screen and (max-width: 768px) {
+    .kas-table thead {
+        display: none;
+    }
+
+    .kas-table, .kas-table tbody, .kas-table tr, .kas-table td {
+        display: block;
+        width: 100%;
+    }
+
+    .kas-table tr {
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+
+    .kas-table td {
+        text-align: right !important;
+        padding-left: 50%;
+        position: relative;
+        border: none;
+    }
+
+    .kas-table td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 10px;
+        width: calc(50% - 20px);
+        padding-right: 10px;
+        white-space: nowrap;
+        font-weight: bold;
+        text-align: left;
+        color: var(--primary-color);
+    }
+
+    .kas-table tfoot td {
+        text-align: center !important;
+    }
+    
+    .kas-table .total-label {
+        text-align: center !important;
+    }
+}
